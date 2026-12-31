@@ -49,4 +49,6 @@ The solar system file is laid out wide, so the planets look small until you zoom
 
 Open the project in Android Studio and run the app module.
 
+A signed APK is in this repo as `InfusoryAssignment.apk`. Copy it to a phone and open it to install. If Android blocks the install, allow installs from that source.
+
 Tap **Add model**, pick a file, then drag or pinch the box. **Interact** switches that model into rotate/zoom mode. **Labels** shows or hides the part names. **Close** removes the model and frees its resources.
