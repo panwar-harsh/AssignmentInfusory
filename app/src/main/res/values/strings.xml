@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">3D Model Viewer</string>
+    <string name="add_model">Add model</string>
+    <string name="close_picker">Close</string>
+    <string name="interaction">Interact</string>
+    <string name="interaction_on">Rotate</string>
+    <string name="labels">Labels</string>
+    <string name="labels_on">Hide</string>
+    <string name="close">Close</string>
+    <string name="loading">Loading…</string>
+    <string name="max_models">You can keep up to %1$d models on screen.</string>
+</resources>
