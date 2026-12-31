@@ -47,6 +47,6 @@ The solar system file is laid out wide, so the planets look small until you zoom
 
 ## How to run
 
-Open the project in Android Studio and run the app module. A signed release build uses the local `viewer-release.jks` keystore, which is not in this repo. Put the keystore path and passwords in `local.properties` as `RELEASE_STORE_FILE`, `RELEASE_STORE_PASSWORD`, `RELEASE_KEY_ALIAS`, and `RELEASE_KEY_PASSWORD`.
+Open the project in Android Studio and run the app module.
 
 Tap **Add model**, pick a file, then drag or pinch the box. **Interact** switches that model into rotate/zoom mode. **Labels** shows or hides the part names. **Close** removes the model and frees its resources.

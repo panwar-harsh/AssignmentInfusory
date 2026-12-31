@@ -14,6 +14,3 @@
 .externalNativeBuild
 .cxx
 local.properties
-viewer-release.jks
-*.apk
-*.aab

@@ -1,18 +1,8 @@
-import java.util.Properties
-
 plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.android)
     alias(libs.plugins.kotlin.compose)
 }
-
-val localProperties = Properties().apply {
-    val file = rootProject.file("local.properties")
-    if (file.exists()) {
-        file.inputStream().use { load(it) }
-    }
-}
-val releaseStore = rootProject.file(localProperties.getProperty("RELEASE_STORE_FILE") ?: "viewer-release.jks")
 
 android {
     namespace = "com.example.myapplication"
@@ -29,21 +19,9 @@ android {
         }
     }
 
-    signingConfigs {
-        create("release") {
-            storeFile = releaseStore
-            storePassword = localProperties.getProperty("RELEASE_STORE_PASSWORD").orEmpty()
-            keyAlias = localProperties.getProperty("RELEASE_KEY_ALIAS") ?: "viewer"
-            keyPassword = localProperties.getProperty("RELEASE_KEY_PASSWORD").orEmpty()
-        }
-    }
-
     buildTypes {
         release {
             isMinifyEnabled = false
-            if (releaseStore.exists()) {
-                signingConfig = signingConfigs.getByName("release")
-            }
             proguardFiles(
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro"
